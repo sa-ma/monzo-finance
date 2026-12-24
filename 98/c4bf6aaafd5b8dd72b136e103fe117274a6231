@@ -1,0 +1,31 @@
+.gitignore
+  s_23bfde3cdca0f2::t_63b9fabb747909 1-3
+README.md
+  s_23bfde3cdca0f2::t_e9d8e11f73cdf7 1-29
+skills/monzo-finance/SKILL.md
+  s_23bfde3cdca0f2::t_d3b8a61886d893 1-31
+skills/monzo-finance/scripts/auth.mjs
+  s_23bfde3cdca0f2::t_6d8d1ea553afdb 1-95
+skills/monzo-finance/scripts/cli.mjs
+  s_23bfde3cdca0f2::t_500e5fa5f562b6 1-41
+skills/monzo-finance/scripts/monzo.mjs
+  s_23bfde3cdca0f2::t_8449536e531bb2 1-58
+test/monzo.test.mjs
+  s_23bfde3cdca0f2::t_d5aff575f180ba 1-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "98c4bf6aaafd5b8dd72b136e103fe117274a6231",
+  "prompts": {},
+  "sessions": {
+    "s_23bfde3cdca0f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a90d-4768-7090-af89-6949a819f3a7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Samaila Bala <samailabalap@gmail.com>"
+    }
+  }
+}
