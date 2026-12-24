@@ -1,0 +1,21 @@
+skills/monzo-finance/scripts/auth.mjs
+  s_23bfde3cdca0f2::t_e9da6d21e6b619 58-61
+skills/monzo-finance/scripts/monzo.mjs
+  s_23bfde3cdca0f2::t_41e9bd6c86f054 33,48-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5b1f61c6a5b8bf161a497fe2e102a6b70d7c182a",
+  "prompts": {},
+  "sessions": {
+    "s_23bfde3cdca0f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a90d-4768-7090-af89-6949a819f3a7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Samaila Bala <samailabalap@gmail.com>"
+    }
+  }
+}
