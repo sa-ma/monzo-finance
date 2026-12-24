@@ -30,6 +30,7 @@ export function dateBoundary(value) {
 export async function listTransactions(token, account, since, before, read = readMonzo) {
   const transactions = [];
   const seen = new Set();
+  const cursors = new Set([since]);
   let cursor = since;
   while (true) {
     const page = await read(token, '/transactions', { account_id: account, since: cursor, before, limit: 100, 'expand[]': 'merchant' });
@@ -44,7 +45,8 @@ export async function listTransactions(token, account, since, before, read = rea
     }
     if (page.transactions.length < 100) return transactions;
     const next = page.transactions.at(-1).id;
-    if (next === cursor) throw new Error('Transaction pagination stalled; results are incomplete');
+    if (cursors.has(next)) throw new Error('Transaction pagination stalled; results are incomplete');
+    cursors.add(next);
     cursor = next;
   }
 }

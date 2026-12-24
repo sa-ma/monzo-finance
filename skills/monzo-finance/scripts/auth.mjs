@@ -55,8 +55,10 @@ export async function authenticate() {
       }
       const result = url.searchParams.get('code');
       res.writeHead(result ? 200 : 400, { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', 'Referrer-Policy': 'no-referrer' });
-      res.end(result ? 'Return to your agent and approve access in the Monzo app.' : 'Monzo authorization was cancelled.');
-      finish(result ? null : new Error('Monzo authorization cancelled'), result);
+      res.end(
+        result ? 'Return to your agent and approve access in the Monzo app.' : 'Monzo authorization was cancelled.',
+        () => finish(result ? null : new Error('Monzo authorization cancelled'), result),
+      );
     });
     function finish(error, result) {
       clearTimeout(timer);
